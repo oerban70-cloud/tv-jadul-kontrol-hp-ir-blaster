@@ -1,7 +1,7 @@
 /*
  * Remote TV dari HP — ESP32-C3 + IR Blaster
+ * Video YouTube (Short): https://youtube.com/shorts/sZ5mr1VMR7g
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
- * (Baris link video YouTube ditambahkan setelah video tayang.)
  *
  * Cara kerja:
  *   ESP32-C3 membuka halaman tombol remote di browser HP lewat WiFi.
