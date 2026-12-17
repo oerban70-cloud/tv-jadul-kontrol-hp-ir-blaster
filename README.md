@@ -6,7 +6,7 @@ diterjemahkan menjadi kode inframerah NEC 38 kHz, menggerakkan
 transistor 2N2222, dan LED inframerah berkedip persis seperti
 remote TV asli.
 
-Video YouTube: link menyusul setelah upload.
+Video YouTube (Short): https://youtube.com/shorts/sZ5mr1VMR7g
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Rangkaian
