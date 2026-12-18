@@ -1,6 +1,7 @@
 /*
  * Remote TV dari HP — ESP32-C3 + IR Blaster
  * Video YouTube (Short): https://youtube.com/shorts/sZ5mr1VMR7g
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=q1-We0gpafc
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  *
  * Cara kerja:
