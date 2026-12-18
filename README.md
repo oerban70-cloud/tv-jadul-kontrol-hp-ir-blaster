@@ -7,6 +7,7 @@ transistor 2N2222, dan LED inframerah berkedip persis seperti
 remote TV asli.
 
 Video YouTube (Short): https://youtube.com/shorts/sZ5mr1VMR7g
+Video tutorial lengkap: https://www.youtube.com/watch?v=q1-We0gpafc
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Rangkaian
